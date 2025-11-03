@@ -1,0 +1,26 @@
+# integer
+print (7-2) 
+print (7+2)
+print (7*2) 
+#float
+print (7/2) 
+print (7//2) #floor division
+print (7**2) #exponentiation
+print (7%2) # modulus
+print (round(3.14159,2))
+print (abs(-7.25))
+print (int(3.99))
+print (float(7))
+print(pow(2,3))
+
+#string 
+print ("Hello " + "World")
+print ("Hello " * 3)
+greet = "Hello"
+name_1 = "Alice"
+name_2 = "Bob"
+print (greet + " " + name_1 + " and " + name_2)
+print (greet + " " + name_1 + "!" * 3)
+print(greet.lower()) 
+print (greet.upper())
+print (greet.islower())
